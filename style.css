@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #bb290f, #421bc5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.player {
+    background-color: #111;
+    width: 320px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+.album-art {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 15px;
+    background: linear-gradient(45deg, #2f5cff, #e20e0e);
+    border-radius: 15px;
+}
+.song-name {
+    margin: 10px 0 5px;
+    font-size: 20px;
+}
+.artist-name {
+    margin: 0 0 15px;
+    font-size: 14px;
+    color: #aaa;
+}
+audio {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.controls {
+    display: flex;
+    justify-content: space-around;
+}
+.controls button {
+    background: #222;
+    border: none;
+    color: white;
+    font-size: 18px;
+    padding: 12px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.controls button:hover {
+    background: #ff3c78;
+}
+.play {
+    background: #ff3c78;
+}
